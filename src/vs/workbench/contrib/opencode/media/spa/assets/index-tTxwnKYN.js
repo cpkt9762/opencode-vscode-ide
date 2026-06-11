@@ -1,0 +1,2 @@
+import{aN as v,bi as d,aq as p,ao as l,bA as g,c4 as w}from"./index-fGu9Qpt2.js";function M(t,n){const e=new ResizeObserver(t);return w(e.disconnect.bind(e)),{observe:s=>e.observe(s,n),unobserve:e.unobserve.bind(e)}}function m(t,n,e){const s=new WeakMap,{observe:f,unobserve:h}=M(o=>{for(const r of o){const{contentRect:a,target:i}=r,b=Math.round(a.width),u=Math.round(a.height),c=s.get(i);(!c||c.width!==b||c.height!==u)&&(n(a,i,r),s.set(i,{width:b,height:u}))}},e);v(o=>{const r=d(p(l(t)));return g(r,o,f,h),r},[])}export{m as c};
+//# sourceMappingURL=index-tTxwnKYN.js.map

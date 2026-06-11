@@ -1,15 +1,15 @@
 {
   "_comment": "Pinned opencode backend artifact for the IDE fork. See .sisyphus/plans/opencode-ide-fork-bundle-backend-plan.md (Step 3 / §4.6). Non-host sha256 entries are filled by CI runners on each target platform. The vendor-opencode-backend Makefile target validates that the host platform's binary at `src` matches `sha256` before copying into .vendored/.",
-  "version": "1.15.14+ide.0",
-  "commit": "dcb1546e5f567b3c6c2a018b0a3b0043e0d3ae69",
-  "commitShort": "dcb1546e5",
-  "builtFrom": "0.0.0-build/v1.15.14-202605311516",
-  "builtAt": "2026-05-31T08:53:15Z",
+  "version": "1.17.3+ide.0",
+  "commit": "1928d5a0c7f110f8a4d8a6ca4c3ce860b2a773d1",
+  "commitShort": "1928d5a0c",
+  "builtFrom": "0.0.0-build/v1.17.3-202606110938",
+  "builtAt": "2026-06-11T09:38:47Z",
   "platforms": {
     "darwin-arm64": {
       "src": "../packages/opencode/dist/opencode-darwin-arm64/bin/opencode",
-      "sha256": "e5da6bd597364ef9ed434f4d1f1e624c6d7d5c904ca91b43e512414229c45868",
-      "size": 108722018
+      "sha256": "b82861acebc0b9c44c43c6911574c9aceecd94de3fae4fd9e1e5fa92b7468efb",
+      "size": 119900642
     },
     "darwin-x64": {
       "src": "../packages/opencode/dist/opencode-darwin-x64/bin/opencode",
